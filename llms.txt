@@ -1,0 +1,19 @@
+# legaltech-object-lifecycle-python
+
+> Typed Python retention decisions for legal-tech objects with storage lifecycle rules and a scheduled sweep.
+
+## What this repository proves
+
+User outcome: A focused Python example that turns legal workflow retention into typed decisions and a runnable storage setup.
+Use case: legal-object-retention
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.bucket.set_lifecycle`
+
+Infrai capabilities used: storage.bucket.create, storage.bucket.set_lifecycle, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_legal_lifecycle.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
